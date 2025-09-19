@@ -1,0 +1,1 @@
+{"name": "60-we-need-to-create-a-personaliz-firebase-002016", "spec": {"port": 8000, "containers": [{"image": "", "name": "60-we-need-to-create-a-personaliz-firebase-002016", "port": 8000, "registry_secret": "benchmarks-docker-credentials"}]}}
